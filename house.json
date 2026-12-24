@@ -1,0 +1,159 @@
+{
+  "name": "Sample House",
+  "sample": true,
+  "start": "hall",
+  "rooms": [
+    {
+      "id": "hall",
+      "name": "Hallway",
+      "size": [
+        4,
+        6
+      ],
+      "wall": "#efebe3",
+      "floor": "#a9825c",
+      "doors": [
+        {
+          "to": "living",
+          "wall": "west"
+        },
+        {
+          "to": "kitchen",
+          "wall": "east"
+        },
+        {
+          "to": "bedroom",
+          "wall": "north"
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/sample/hall-1.svg",
+          "caption": "Front door",
+          "wall": "south"
+        },
+        {
+          "src": "photos/sample/hall-2.svg",
+          "caption": "Hall table",
+          "wall": "east"
+        }
+      ]
+    },
+    {
+      "id": "living",
+      "name": "Living room",
+      "size": [
+        6,
+        5
+      ],
+      "wall": "#e9e1d5",
+      "floor": "#b98d62",
+      "doors": [
+        {
+          "to": "hall",
+          "wall": "east"
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/sample/living-1.svg",
+          "caption": "Sofa and window",
+          "wall": "west"
+        },
+        {
+          "src": "photos/sample/living-2.svg",
+          "caption": "Fireplace",
+          "wall": "north"
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "size": [
+        5,
+        5
+      ],
+      "wall": "#e3ece6",
+      "floor": "#bdb7a9",
+      "doors": [
+        {
+          "to": "hall",
+          "wall": "west"
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/sample/kitchen-1.svg",
+          "caption": "Counter and sink",
+          "wall": "east"
+        },
+        {
+          "src": "photos/sample/kitchen-2.svg",
+          "caption": "Fridge and stove",
+          "wall": "north"
+        }
+      ]
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom",
+      "size": [
+        5,
+        5
+      ],
+      "wall": "#dde3ec",
+      "floor": "#c3a27d",
+      "doors": [
+        {
+          "to": "hall",
+          "wall": "south"
+        },
+        {
+          "to": "bath",
+          "wall": "east"
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/sample/bedroom-1.svg",
+          "caption": "Bed",
+          "wall": "north"
+        },
+        {
+          "src": "photos/sample/bedroom-2.svg",
+          "caption": "Window and closet",
+          "wall": "west"
+        }
+      ]
+    },
+    {
+      "id": "bath",
+      "name": "Bathroom",
+      "size": [
+        3.6,
+        3.6
+      ],
+      "wall": "#d9e9ec",
+      "floor": "#a9b7bd",
+      "doors": [
+        {
+          "to": "bedroom",
+          "wall": "west"
+        }
+      ],
+      "photos": [
+        {
+          "src": "photos/sample/bath-1.svg",
+          "caption": "Bathtub",
+          "wall": "east"
+        },
+        {
+          "src": "photos/sample/bath-2.svg",
+          "caption": "Sink and mirror",
+          "wall": "north"
+        }
+      ]
+    }
+  ]
+}

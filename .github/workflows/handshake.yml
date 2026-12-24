@@ -1,19 +1,14 @@
 name: Omen Vault Handshake
 on: [push]
+permissions:
+  contents: read
 jobs:
   handshake:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Verify Key
-        run: |
-          echo "Handshake Verified: $(date)" > LOGS.md
+        run: bash .github/scripts/check-key.sh
         env:
-          GITHUB_TOKEN: ${{ secrets.VAULT_HANDSHAKE_KEY }}
-      - name: Agentic Update
-        run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "Omen Agent"
-          git add LOGS.md
-          git commit -m "Agentic Handshake Complete"
-          git push
+          VAULT_KEY: ${{ secrets.VAULT_HANDSHAKE_KEY }}
+          EXPECTED_SHA256: ${{ vars.VAULT_HANDSHAKE_SHA256 }}

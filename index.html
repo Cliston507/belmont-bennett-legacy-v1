@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Home walk-through</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="view" tabindex="0" role="application" aria-label="3D room. Drag or use the arrow keys to look around."></div>
+  <div id="fade"></div>
+
+  <header class="glass">
+    <div>
+      <h1 id="house-name">Loading…</h1>
+      <p id="notice"></p>
+    </div>
+    <button id="mode" type="button" hidden>Just photos</button>
+  </header>
+
+  <main id="tour" hidden></main>
+
+  <nav id="controls" class="glass" aria-label="Rooms" hidden>
+    <p id="where" aria-live="polite"></p>
+    <div id="rooms"></div>
+  </nav>
+
+  <dialog id="photo" aria-label="Photo">
+    <img id="photo-img" alt="">
+    <p id="photo-caption"></p>
+    <div class="row">
+      <button id="prev" type="button">Back</button>
+      <button id="close" type="button">Close</button>
+      <button id="next" type="button">Next</button>
+    </div>
+  </dialog>
+
+  <noscript><p class="message">This page needs JavaScript turned on.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
